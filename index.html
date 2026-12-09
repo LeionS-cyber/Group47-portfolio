@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group 47 | Smart Smoke & Gas Detection</title>
+<style>
+:root{--bg:#071321;--panel:#102238;--panel2:#142b43;--text:#edf5ff;--muted:#a9bbcf;--cyan:#5de0d2;--blue:#6aa9ff;--line:rgba(190,215,240,.14)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(7,19,33,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:1px}.brand span{color:var(--cyan)}
+.links{display:flex;gap:22px;flex-wrap:wrap}.links a{font-size:.9rem;color:var(--muted)}.links a:hover{color:var(--cyan)}
+.hero{padding:100px 0 82px;background:radial-gradient(ellipse at 80% 20%,rgba(55,135,190,.22),transparent 45%),linear-gradient(135deg,#0a1c30,#071321)}
+.eyebrow,.kicker{color:var(--cyan);font-size:.78rem;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(2.5rem,6vw,5rem);line-height:1.08;max-width:900px;margin:18px 0}
+h1 span{color:var(--cyan)}.hero p{font-size:1.1rem;color:var(--muted);max-width:740px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 19px;border-radius:9px;background:var(--cyan);color:#06202a;font-weight:700}
+.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}
+.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:30px}.pill,.tag{border:1px solid var(--line);border-radius:30px;padding:6px 12px;color:var(--muted);font-size:.82rem}
+section{padding:76px 0}.dark{background:#0a1929}.head{max-width:760px;margin-bottom:30px}.head h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.2;margin:9px 0}.head p,.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:23px}
+.card h3{margin:7px 0 9px}.card p,.card li{color:var(--muted)}
+.icon{font-size:1.5rem}.list{padding-left:20px}.list li{margin:8px 0}
+.flow{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+.node{padding:15px 17px;border:1px solid rgba(93,224,210,.35);border-radius:10px;background:var(--panel2);text-align:center}
+.arrow{color:var(--cyan);font-size:1.4rem}
+.sdg{border-top:3px solid var(--cyan)}.sdg:nth-child(2){border-top-color:#e4b84c}.sdg:nth-child(3){border-top-color:#e66b70}
+.member{display:flex;flex-direction:column;min-height:190px}.member .role{color:var(--cyan);font-size:.86rem}.member a{margin-top:auto;color:var(--cyan);font-weight:700}
+.member a:hover{text-decoration:underline}
+.notice{padding:15px 18px;border-left:3px solid var(--cyan);background:rgba(93,224,210,.06);color:var(--muted);border-radius:5px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.86rem}
+@media(max-width:800px){.grid{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.hero{padding:70px 0}.links{gap:12px}.links a{font-size:.8rem}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav">
+<a class="brand" href="#home">GROUP <span>47</span></a>
+<div class="links">
+<a href="#overview">Overview</a><a href="#system">System</a><a href="#objectives">Objectives</a><a href="#sdgs">SDGs</a><a href="#team">Our Team</a>
+</div></div></nav>
+
+<header class="hero" id="home"><div class="wrap">
+<div class="eyebrow">IETP4115 · Integrated Engineering Team Project</div>
+<h1>Smart Smoke and Gas Leakage Detection <span>in a Contained Space</span></h1>
+<p>A proposed safety system that monitors air conditions in enclosed environments and gives early audible and visual warnings when smoke or dangerous gas levels are detected.</p>
+<div class="actions"><a class="btn" href="#overview">Explore the project ↓</a><a class="btn alt" href="#team">Meet Group 47</a></div>
+<div class="meta"><span class="pill">Group 47</span><span class="pill">Engineering Team Project</span><span class="pill">Project Portfolio</span></div>
+</div></header>
+
+<main>
+<section id="overview"><div class="wrap">
+<div class="head"><div class="kicker">01 / Project overview</div><h2>Why this project matters</h2>
+<p>Smoke and gas accumulation in enclosed spaces can create serious risks. This project proposes an affordable system for detecting potential hazards early and notifying people nearby.</p></div>
+<div class="two">
+<div class="card"><div class="icon">⚠️</div><h3>The problem</h3><p>In places such as homes, laboratories, and storage rooms, smoke or gas leakage may go unnoticed until it becomes dangerous. Delayed awareness can increase the risk of fire, poisoning, and related accidents.</p></div>
+<div class="card"><div class="icon">🛡️</div><h3>Our proposed solution</h3><p>Sensors monitor the surrounding air. A microcontroller processes their readings and activates a buzzer and warning lights when readings reach predefined safety thresholds. An LCD displays the sensor readings.</p></div>
+</div>
+</div></section>
+
+<section class="dark" id="system"><div class="wrap">
+<div class="head"><div class="kicker">02 / Proposed system</div><h2>How the system is intended to work</h2><p>This is the planned information flow based on the submitted project concept.</p></div>
+<div class="card">
+<div class="flow">
+<div class="node"><strong>Air sensors</strong><br><small>MQ-2 / MQ-5</small></div><div class="arrow">→</div>
+<div class="node"><strong>Microcontroller</strong><br><small>Arduino Uno / ESP32</small></div><div class="arrow">→</div>
+<div class="node"><strong>LCD display</strong><br><small>Live readings</small></div><div class="arrow">+</div>
+<div class="node"><strong>Warning outputs</strong><br><small>Buzzer + LEDs</small></div>
+</div>
+<p class="muted" style="margin-top:20px">The microcontroller compares sensor readings with thresholds established during system design and testing. Wireless notifications may be explored as an optional feature.</p>
+</div>
+<div class="two" style="margin-top:18px">
+<div class="card"><h3>Planned hardware</h3><ul class="list"><li>Arduino Uno or ESP32</li><li>MQ-2 smoke and gas sensor</li><li>MQ-5 gas sensor</li><li>Buzzer and LED warning lights</li><li>16×2 LCD display</li></ul></div>
+<div class="card"><h3>Supporting materials and tools</h3><ul class="list"><li>Breadboard and jumper wires</li><li>Resistors and connecting cables</li><li>Power supply</li><li>Computer with Arduino IDE</li><li>Enclosure and mounting materials</li></ul></div>
+</div>
+</div></section>
+
+<section id="objectives"><div class="wrap">
+<div class="head"><div class="kicker">03 / Project objectives</div><h2>What we aim to achieve</h2></div>
+<div class="grid">
+<div class="card"><h3>01 · Detect hazards</h3><p>Detect smoke and gas leakage using sensors.</p></div>
+<div class="card"><h3>02 · Give alerts</h3><p>Provide immediate alerts through a buzzer and warning lights.</p></div>
+<div class="card"><h3>03 · Monitor air</h3><p>Monitor air conditions inside enclosed spaces.</p></div>
+<div class="card"><h3>04 · Improve safety</h3><p>Reduce the risk of fire, gas poisoning, and related accidents.</p></div>
+<div class="card"><h3>05 · Keep it accessible</h3><p>Develop an affordable and reliable safety system.</p></div>
+<div class="card"><h3>Intended environments</h3><p>Homes, laboratories, storage rooms, and other suitable enclosed spaces.</p></div>
+</div>
+</div></section>
+
+<section class="dark" id="sdgs"><div class="wrap">
+<div class="head"><div class="kicker">04 / Sustainable development</div><h2>Related United Nations SDGs</h2><p>The project concept is connected to three Sustainable Development Goals.</p></div>
+<div class="grid">
+<div class="card sdg"><span class="tag">SDG 3</span><h3>Good Health and Well-being</h3><p>Supporting early awareness of indoor hazards and helping reduce exposure to dangerous conditions.</p></div>
+<div class="card sdg"><span class="tag">SDG 7</span><h3>Affordable and Clean Energy</h3><p>Promoting accessible safety technology for spaces where energy and gas are used.</p></div>
+<div class="card sdg"><span class="tag">SDG 11</span><h3>Sustainable Cities and Communities</h3><p>Contributing to safer homes, buildings, and community environments.</p></div>
+</div>
+</div></section>
+
+<section id="team"><div class="wrap">
+<div class="head"><div class="kicker">05 / The people behind the project</div><h2>Meet Group 47</h2><p>Each member will maintain an individual portfolio documenting their role, activities, learning, and project evidence.</p></div>
+<div class="grid">
+<div class="card member"><h3>Member 1</h3><div class="role">Add member name · Department · Role</div><p>Individual portfolio</p><a href="#" onclick="return false">Portfolio link to be added</a></div>
+<div class="card member"><h3>Member 2</h3><div class="role">Add member name · Department · Role</div><p>Individual portfolio</p><a href="#" onclick="return false">Portfolio link to be added</a></div>
+<div class="card member"><h3>Member 3</h3><div class="role">Add member name · Department · Role</div><p>Individual portfolio</p><a href="#" onclick="return false">Portfolio link to be added</a></div>
+<div class="card member"><h3>Member 4</h3><div class="role">Add member name · Department · Role</div><p>Individual portfolio</p><a href="#" onclick="return false">Portfolio link to be added</a></div>
+<div class="card member"><h3>Member 5</h3><div class="role">Add member name · Department · Role</div><p>Individual portfolio</p><a href="#" onclick="return false">Portfolio link to be added</a></div>
+<div class="card member"><h3>Member 6</h3><div class="role">Sami Siraj Nurhussein · Software Engineering · Interface Developer</div><p>Individual portfolio</p><a href="https://github.com/">Replace with Sami's published portfolio URL ↗</a></div>
+<div class="card member"><h3>Member 7</h3><div class="role">Add member name · Department · Role</div><p>Individual portfolio</p><a href="#" onclick="return false">Portfolio link to be added</a></div>
+<div class="card member"><h3>Member 8</h3><div class="role">Add member name · Department · Role</div><p>Individual portfolio</p><a href="#" onclick="return false">Portfolio link to be added</a></div>
+<div class="card member"><h3>Member 9</h3><div class="role">Add member name · Department · Role</div><p>Individual portfolio</p><a href="#" onclick="return false">Portfolio link to be added</a></div>
+<div class="card member"><h3>Member 10</h3><div class="role">Add member name · Department · Role</div><p>Individual portfolio</p><a href="#" onclick="return false">Portfolio link to be added</a></div>
+</div>
+<div class="notice" style="margin-top:20px">Team members: replace the placeholders with each member's confirmed name, department, assigned role, and published portfolio URL. Do not add progress claims or test results until the work has actually been completed.</div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+<div class="head"><div class="kicker">06 / Project documentation</div><h2>Progress and evidence</h2><p>This group portfolio will grow as the project develops.</p></div>
+<div class="two">
+<div class="card"><h3>What we will document</h3><ul class="list"><li>Research and design decisions</li><li>Sensor and microcontroller integration</li><li>LCD interface and warning logic</li><li>Hardware assembly and testing</li><li>Challenges, solutions, and improvements</li></ul></div>
+<div class="card"><h3>Evidence to add</h3><ul class="list"><li>Team meeting records</li><li>System block diagram and circuit diagram</li><li>Code and interface screenshots</li><li>Photos of the prototype</li><li>Test observations and results</li></ul></div>
+</div>
+<p class="notice" style="margin-top:18px">This page describes the approved project concept and planned system. Implementation status, measurements, calibration values, and test results should be added only when verified by the team.</p>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 · Group 47 · IETP4115 · Smart Smoke and Gas Leakage Detection in a Contained Space</div></footer>
+</body>
+</html>
